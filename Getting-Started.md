@@ -1,0 +1,5 @@
+Once you have finished the installation guide and created your first account, you should be inside a motel room. From here, the first thing you'll have to do is go close to the mirror and create your character there, so you can log into the world.
+
+Once you've created your first character, you'll probably want to have administrative rights, so you'll have to log out of the server so you can set the admin status on your character. If you don't know how to achieve it, you can find the answer heading yourself to the [FAQ](https://github.com/xabier1989/WiredPlayers-RP/wiki/FAQ). Going back to the motel room, you can log into the world and meet other players just going close to the door and pressing the F key.
+
+Now you have to customize the environment creating new businesses, houses, parkings, etc. You can go back to the [FAQ](https://github.com/xabier1989/WiredPlayers-RP/wiki/FAQ) and search there how to check all the available commands.
